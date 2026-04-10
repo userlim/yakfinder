@@ -50,7 +50,7 @@ export async function POST(request: NextRequest) {
   }
 }
 
-export async function GET(request: NextRequest) {
+export async function GET() {
   // GET endpoint for IndexNow verification
   return NextResponse.json({
     message: 'IndexNow API endpoint is active',
